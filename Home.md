@@ -1,1 +1,6 @@
 * [MVP List](https://github.com/Paul-Ryan/catstarter/wiki/MVP-List)
+* [Database Schema](https://github.com/Paul-Ryan/catstarter/wiki/Database-Schema)
+* [Routes](https://github.com/Paul-Ryan/catstarter/wiki/Routes)
+* [Sample State](https://github.com/Paul-Ryan/catstarter/wiki/Routes)
+* [Component Hierarchy](https://github.com/Paul-Ryan/catstarter/wiki/Component-Hierarchy)
+* [Wireframes](https://github.com/Paul-Ryan/catstarter/wiki/Wireframes)
