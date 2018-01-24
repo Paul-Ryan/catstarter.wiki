@@ -2,7 +2,7 @@ Catstarter is a Kickstarter clone. It allows users to post projects needing fund
 
 It is not cat-themed, probably. I just needed a clever name for it and I like my cats. 
 
-1. ****Projects
+1.**Projects**
 * Users can create, view, and edit their own projects
 * Good styling
 * Smooth bug-free navigation
