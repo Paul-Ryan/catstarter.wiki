@@ -1,4 +1,4 @@
-* [MVP List](https://github.com/Paul-Ryan/catstarter/wiki/MVP-List)
+* [MVP List](MVP-List)
 * [Database Schema](https://github.com/Paul-Ryan/catstarter/wiki/Database-Schema)
 * [Routes](https://github.com/Paul-Ryan/catstarter/wiki/Routes)
 * [Sample State](https://github.com/Paul-Ryan/catstarter/wiki/Routes)
