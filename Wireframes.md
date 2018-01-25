@@ -1,3 +1,3 @@
 * wireframes
 
-![Cat wireframe](catstarter/mockup/new_mockup_1.png)
+![Cat wireframe](New%20Mockup%201.png)
