@@ -10,3 +10,7 @@
   - Components:
     - SessionButtonContainer + SessionButtons
       - State: session
+
+# Projects
+* `ProjectIndexContainer` + `ProjectIndex`
+  - Route: /#/
