@@ -7,7 +7,7 @@ It is not cat-themed, probably. I just needed a clever name for it and I like my
 3. **Hosting on Heroku**
 
 4. **Projects**
-4. * Users can create, view, and edit their own projects
+* * Users can create, view, and edit their own projects
 * Good styling
 * Smooth bug-free navigation
 5. **Backing projects & rewards**
