@@ -6,11 +6,20 @@
     - MainContent - holds all other components
 
 # navbar
-* navbar
-  - Components:
+  - Sign in:
     - SessionButtonContainer + SessionButtons
       - State: session
+  - Explore (all projects)
+  - Start a project
 
 # Projects
 * `ProjectIndexContainer` + `ProjectIndex`
   - Route: /#/
+
+# Show Page
+  - Route /#/projects/:projectId
+  - State: project, rewards, 
+  - Components: 
+    - Project Container
+    - Reward Container
+
