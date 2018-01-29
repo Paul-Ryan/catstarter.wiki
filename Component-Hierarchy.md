@@ -12,10 +12,15 @@
   - Explore (all projects)
   - Start a project
 
-# Projects
-* `ProjectIndexContainer` + `ProjectIndex`
+# Home
   - Route: /#/
-
+  - Components: 
+    - Categories
+    - Featured Project
+    - New and Noteworthy
+    - Recommended
+    - `ProjectIndexContainer` + `ProjectIndex`
+    
 # Show Page
   - Route /#/projects/:projectId
   - State: project, rewards, 
