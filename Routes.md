@@ -9,7 +9,7 @@
 
 # Frontend routes
 
-* GET / StaticPagesController#root
+* GET / StaticPagesController#root - home
 
 # Frontend Routes
 * /signup
