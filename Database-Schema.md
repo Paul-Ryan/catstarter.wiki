@@ -1,33 +1,46 @@
 # Database Schema 
 
-| Column name    | Data Type    | Description    |    |
+| project    | Data Type    | Description    | Notes    |
 |----------------|--------------|----------------|----|
-| Sample Data    |    |    |    |
-
-| Project    | Data Type    | Description    |    |
-|----------------|--------------|----------------|----|
-| id       | integer   | not null   |    |
+| id       | integer   | not null   | primary_key    |
 | title       | string   | not null, unique   |    |
 | blurb      | text   | not null   |     | 
 | description       | text   | not null   |     | 
-| author_id       | integer   | not null   | foreign key, indexed    |
+| author_id       | integer   | not null   | indexed, foreign_key: users    |
 | due_date       | date   | not null   |    |
 | funding_goal       | integer   | not null   |    |
 | current_funding       | integer   | default: 0   |    |
 | image_url       | string   | not null   |    |
 
-| category_names    | Data Type    | Description    |    |
-| name      | string   | not null   |    |
-
-| categories    | Data Type    | Description    |    |
+| category_names    | Data Type    | Description    | Notes    |
 |----------------|--------------|----------------|----|
-| project_id      | integer   | not null   | indexed    |
-| category_id      | integer   | not null   | indexed    |
+| id       | integer   | not null   | primary_key    |
+| name      | string   | not null, unique   |     |
 
-| Users    | Data Type    | Description    | Notes    |
+| categories    | Data Type    | Description    | Notes    |
 |----------------|--------------|----------------|----|
-| id       | integer   | not null   | Primary key    |
+| project_id      | integer   | not null   | indexed, foreign_key: projects    |
+| category_id      | integer   | not null   | indexed, foreign_key: category_names    |
+
+| users    | Data Type    | Description    | Notes    |
+|----------------|--------------|----------------|----|
+| id       | integer   | not null   | primary key    |
 | username       | string   | not null, unique   | indexed    |
 | password_digest       | string   | not null   |    |
 | email       | string   | not null, unique   | indexed    |
 | session_token       | string   | not null, unique   | indexed    |
+
+| rewards    | Data Type    | Description    | Notes    |
+|----------------|--------------|----------------|----|
+| id       | integer   | not null   | primary_key   |
+| title       | string   | not null   |    |
+| description       | integer   | not null   |    |
+| reward_amount       | integer   | not null   |    |
+
+| pledges    | Data Type    | Description    | Notes    |
+|----------------|--------------|----------------|----|
+| id       | integer   | not null   | primary_key    |
+| pledge_id       | integer   | not null   | foreign_key: users    |
+| project_id       | integer   | not null   | foreign_key: projects    |
+| reward_id       | integer   | not null   | foreign_key: rewards    |
+| pledge_amount       | integer   | not null   | not null   |
