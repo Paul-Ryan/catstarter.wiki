@@ -15,7 +15,9 @@
 # API endpoints
 
 ## users
-* POST /api/users - sign up
+* [POST] api/users: "users#create" (signup),
+* [POST] api/session: "sessions#create" (login),
+* [DELETE] api/session: "sessions#destroy" (logout)
 
 ## projects
 * GET   api/projects/ - returns a project project
