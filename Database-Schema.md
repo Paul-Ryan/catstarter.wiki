@@ -9,7 +9,6 @@
 | author_id       | integer   | not null   | indexed, foreign_key: users    |
 | due_date       | date   | not null   |    |
 | funding_goal       | integer   | not null   |    |
-| current_funding       | integer   | default: 0   |    |
 | image_url       | string   | not null   |    |
 
 | category_names    | Data Type    | Description    | Notes    |
