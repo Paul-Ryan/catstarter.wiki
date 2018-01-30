@@ -33,6 +33,7 @@
 | rewards    | Data Type    | Description    | Notes    |
 |----------------|--------------|----------------|----|
 | id       | integer   | not null   | primary_key   |
+| project_id       | integer   | not null   | foreign_key: project   |
 | title       | string   | not null   |    |
 | description       | integer   | not null   |    |
 | reward_minimum_amount       | integer   | not null   |    |
