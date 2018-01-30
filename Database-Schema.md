@@ -35,7 +35,7 @@
 | id       | integer   | not null   | primary_key   |
 | title       | string   | not null   |    |
 | description       | integer   | not null   |    |
-| reward_amount       | integer   | not null   |    |
+| reward_minimum_amount       | integer   | not null   |    |
 
 | pledges    | Data Type    | Description    | Notes    |
 |----------------|--------------|----------------|----|
