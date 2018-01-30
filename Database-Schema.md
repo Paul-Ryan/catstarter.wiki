@@ -42,9 +42,10 @@
 | id       | integer   | not null   | primary_key    |
 | user_id       | integer   | not null   | foreign_key: users    |
 | project_id       | integer   | not null   | foreign_key: projects    |
-| reward_id       | integer   | not null   | foreign_key: rewards    |
 | pledge_amount       | integer   | not null   | not null   |
 
-| pledges    | Data Type    | Description    | Notes    |
+| reward_ownership    | Data Type    | Description    | Notes    |
 |----------------|--------------|----------------|----|
 | id       | integer   | not null   | primary_key    |
+| reward_id       | integer   | not null   | foreign_key: rewards    |
+| user_id       | integer   | not null   | foreign_key: users    |
