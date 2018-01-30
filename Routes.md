@@ -1,16 +1,9 @@
-
 # API Endpoints
-
-## users
-## session
-## projects
-
-
-# Frontend routes
 
 * GET / StaticPagesController#root - home
 
 # Frontend Routes
+
 * /signup - new user
 * /signin - new session
 * /users/:userId - show user, backed projects, rewards, authored projects
