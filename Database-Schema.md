@@ -40,7 +40,11 @@
 | pledges    | Data Type    | Description    | Notes    |
 |----------------|--------------|----------------|----|
 | id       | integer   | not null   | primary_key    |
-| pledge_id       | integer   | not null   | foreign_key: users    |
+| user_id       | integer   | not null   | foreign_key: users    |
 | project_id       | integer   | not null   | foreign_key: projects    |
 | reward_id       | integer   | not null   | foreign_key: rewards    |
 | pledge_amount       | integer   | not null   | not null   |
+
+| pledges    | Data Type    | Description    | Notes    |
+|----------------|--------------|----------------|----|
+| id       | integer   | not null   | primary_key    |
