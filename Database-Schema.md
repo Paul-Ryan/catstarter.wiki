@@ -48,4 +48,4 @@
 |----------------|--------------|----------------|----|
 | id       | integer   | not null   | primary_key    |
 | reward_id       | integer   | not null   | foreign_key: rewards    |
-| user_id       | integer   | not null   | foreign_key: users    |
+| pledge_id       | integer   | not null   | foreign_key: pledges    |
