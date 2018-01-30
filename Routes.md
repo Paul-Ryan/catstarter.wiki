@@ -15,7 +15,7 @@
 # API endpoints
 
 ## users
-* [POST] api/users: "users#create" (signup),
+* [`POST`] `api/users`: "users#create" (signup),
 * [POST] api/session: "sessions#create" (login),
 * [DELETE] api/session: "sessions#destroy" (logout)
 
