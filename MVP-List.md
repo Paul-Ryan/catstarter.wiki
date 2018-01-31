@@ -23,7 +23,7 @@ It is not cat-themed, probably. I just needed a clever name for it and I like my
   * Smooth bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
 
-7. **Categories/Discover**
+## 7. **Categories/Discover**
   * Users can browse categories of projects
   * Users can browse through complete lists of projects
   * Good styling
