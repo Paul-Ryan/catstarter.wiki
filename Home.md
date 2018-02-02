@@ -1,4 +1,4 @@
-# [Catstarter](https://www.heroku.com/home)
+# [Catstarter](https://catstarter.herokuapp.com/#/)
 
 * [MVP List](MVP-List)
 * [Database Schema](Database-Schema)
