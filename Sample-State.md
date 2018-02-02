@@ -12,8 +12,6 @@
         author_id: 1,
         due_date: 06/28/18,
         funding_goal: 5000,
-        current_funding: 2000,
-        categories: [1],
         img_url: "http:kickstarter.com",
       },
       2: {
@@ -24,8 +22,6 @@
         author_id: 3,
         due_date: 06/15/18,
         funding_goal: 1000000,
-        current_funding: 2000,
-        categories: [1, 2],
         img_url: "http:kickstarter.com",
       },
     }
