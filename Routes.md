@@ -22,9 +22,9 @@
 ## projects
 * [`GET`] `api/projects`: "projects#index" returns a project project,
 * [`POST`] `api/projects`: "projects#create" creates a project,
-* [`GET`] `api/projects/:projectId`: "projects#show" returns a project project,
-* [`PATCH`] `api/projects/:projectId`: "projects#update" edits a project,
-* [`DELETE`] `api/projects/:projectId`: "projects#destory" deletes a project
+* [`GET`] `api/projects/:projectId`: "projects#show" returns a project,
+* [`PATCH`] `api/projects/:projectId`: "projects#update" edit a project,
+* [`DELETE`] `api/projects/:projectId`: "projects#destroy" delete a project
 
 ## users
 * SHOW api/users/:userId - returns user information
