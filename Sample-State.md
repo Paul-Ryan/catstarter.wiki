@@ -47,10 +47,10 @@
     users: {
       11: {
         id: 11,
-        username: "bart",
+        username: "Bart",
         email: "user@gmail.com",
-        backed_id: [1, 2], --JOINS table?
-        img_url: "....jpg",
+        password_digets: "$2a$10$T..."
+        session_token: "wkGqab..."
       }
     }
   },
@@ -60,8 +60,8 @@
   },
 
   errors: {
-    login: ["Incorrect username or password"],
-    projectForm: ["Must complete all fields"]
+    projectErrors: [],
+    sessionErrors: ["Incorrect username or password"]
   },
 
   session: {
@@ -69,7 +69,6 @@
       id: 1,
       username: "username",
       email: "name@email.com",
-      img_url: "....jpg",
     }
   }
 }
