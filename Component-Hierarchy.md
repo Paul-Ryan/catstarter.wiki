@@ -20,6 +20,13 @@
     - New and Noteworthy
     - Recommended
     - `ProjectIndexContainer` + `ProjectIndex`
+
+# Project Index
+  - Route /#/projects
+  - State: projects, categories, pledges
+  - Components: 
+    - Category bar
+    - Project thumbnail
     
 # Show Page
   - Route /#/projects/:projectId
