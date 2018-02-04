@@ -49,8 +49,6 @@
         id: 11,
         username: "Bart",
         email: "user@gmail.com",
-        password_digets: "$2a$10$T..."
-        session_token: "wkGqab..."
       }
     }
   },
