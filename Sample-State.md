@@ -34,6 +34,13 @@
         pledge_amount: 45,
       }
     },
+    pledges: {
+      1: {
+        user_id: 2,
+        project_id: 4,
+        pledge_amount: 100
+      }
+    },
     categories: {
       1: {
         id: 1,
