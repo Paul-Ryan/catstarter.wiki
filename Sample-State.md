@@ -61,7 +61,8 @@
   },
 
   ui: {
-    loading: false;
+    loading: false,
+    current_category: games,
   },
 
   errors: {
