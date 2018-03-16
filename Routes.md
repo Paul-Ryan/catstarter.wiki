@@ -40,8 +40,6 @@
 ## categories
 * GET /api/categories - lists categories
 * SHOW /api/categories/:categoryId - returns projects of a particular category
-* POST /api/categories/ - create a new category
-* DELETE /api/categories/ - delete a category
 
 ## pledges
 * POST /api/projects/:projectId/pledges - create a new pledge
